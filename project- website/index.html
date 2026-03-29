@@ -1,0 +1,381 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>CraftNexa Studio</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;600&display=swap" rel="stylesheet">
+<script src="https://cdn.jsdelivr.net/npm/particles.js"></script>
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+}
+
+body{
+    background:#020617;
+    color:white;
+    scroll-behavior:smooth;
+}
+
+/* NAVBAR */
+header{
+    position:fixed;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    padding:20px 50px;
+    background:rgba(0,0,0,0.6);
+    backdrop-filter:blur(10px);
+    z-index:1000;
+}
+
+.logo{
+    font-size:22px;
+    font-weight:600;
+}
+
+nav a{
+    margin-left:25px;
+    color:white;
+    text-decoration:none;
+    cursor:pointer;
+}
+
+/* HERO */
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    flex-direction:column;
+    text-align:center;
+    position:relative;
+    background:url('https://images.unsplash.com/photo-1518770660439-4636190af475') no-repeat center/cover;
+}
+
+.hero::before{
+    content:"";
+    position:absolute;
+    width:100%;
+    height:100%;
+    background:rgba(0,0,0,0.7);
+}
+
+#particles-js{
+    position:absolute;
+    width:100%;
+    height:100%;
+    z-index:1;
+}
+
+.hero h1, .hero p, .hero button{
+    position:relative;
+    z-index:2;
+}
+
+.hero h1{
+    font-size:45px;
+}
+
+.hero button{
+    margin-top:20px;
+    padding:14px 30px;
+    border:none;
+    border-radius:30px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+}
+
+/* SERVICES */
+.services{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.service-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.card{
+    background:#1e293b;
+    padding:20px;
+    border-radius:15px;
+    width:250px;
+    transition:0.3s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+/* PORTFOLIO */
+.portfolio{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.portfolio-box{
+    display:flex;
+    justify-content:center;
+    gap:20px;
+    flex-wrap:wrap;
+}
+
+.project{
+    width:260px;
+    background:#1e293b;
+    border-radius:15px;
+    overflow:hidden;
+}
+
+.project img{
+    width:100%;
+    height:180px;
+    object-fit:cover;
+}
+
+.project a{
+    display:block;
+    padding:10px;
+    color:#38bdf8;
+}
+
+/* CONTACT */
+.contact{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.contact button{
+    padding:12px 25px;
+    border:none;
+    border-radius:25px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+}
+
+/* WHATSAPP */
+.whatsapp{
+    position:fixed;
+    bottom:20px;
+    right:20px;
+    background:#25D366;
+    padding:15px;
+    border-radius:50%;
+    color:white;
+    text-decoration:none;
+}
+
+/* FOOTER */
+footer{
+    text-align:center;
+    padding:20px;
+    background:black;
+}
+/* PRICING */
+.pricing{
+    padding:100px 20px;
+    text-align:center;
+}
+
+.pricing-box{
+    display:flex;
+    justify-content:center;
+    gap:25px;
+    flex-wrap:wrap;
+}
+
+.price-card{
+    background:#6383be;
+    padding:30px;
+    border-radius:20px;
+    width:260px;
+    transition:0.3s;
+}
+
+.price-card h1{
+    margin:15px 0;
+    color:#10455c;
+}
+
+.price-card button{
+    margin-top:15px;
+    padding:10px 20px;
+    border:none;
+    border-radius:25px;
+    background:#38bdf8;
+    color:white;
+    cursor:pointer;
+}
+
+/* HIGHLIGHT PLAN */
+.popular{
+    transform:scale(1.1);
+    background:#38bdf8;
+    color:black;
+}
+.hero{
+    height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    background:url('https://images.unsplash.com/photo-1518770660439-4636190af475') repeat-x;
+    animation:moveBg 20s linear infinite;
+}
+
+@keyframes moveBg{
+    0%{ background-position:0 0; }
+    100%{ background-position:1000px 0; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- NAVBAR -->
+<header>
+<div class="logo">CraftNexa Studio</div>
+<nav>
+<a onclick="scrollToSection('home')">Home</a>
+<a onclick="scrollToSection('services')">Services</a>
+<a onclick="scrollToSection('portfolio')">Portfolio</a>
+<a onclick="scrollToSection('contact')">Contact</a>
+</nav>
+</header>
+
+<!-- HERO -->
+<section class="hero" id="home">
+<div id="particles-js"></div>
+<h1>We Build Stunning Websites</h1>
+<p>Modern | Fast | Responsive</p>
+
+<p>🚀 Grow Your Business Online</p>
+<button onclick="scrollToSection('services')">Get Started</button>
+</section>
+
+<!-- SERVICES -->
+<section class="services" id="services">
+<h2>Our Services</h2>
+<div class="service-box">
+
+<div class="card">
+<h3>🏋️ Gym Website</h3>
+<p>Fitness UI with plans</p>
+</div>
+
+<div class="card">
+<h3>🛒 Shop Website</h3>
+<p>Online store UI</p>
+</div>
+
+<div class="card">
+<h3>📚 Tuition Website</h3>
+<p>Course platform UI</p>
+</div>
+
+</div>
+</section>
+
+<!-- PORTFOLIO -->
+<section class="portfolio" id="portfolio">
+<h2>Our Work</h2>
+
+<div class="portfolio-box">
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1599058917212-d750089bc07e">
+<a href="C:\Users\Hp\Desktop\project- website\gym\index.html">View Demo</a>
+
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1607082349566-187342175e2f">
+<a href="C:\Users\Hp\Desktop\project- website\shop\index.html">View Demo</a>
+
+</div>
+
+<div class="project">
+<img src="https://images.unsplash.com/photo-1523240795612-9a054b0db644?w=800">
+<a href="C:\Users\Hp\Desktop\project- website\tuition\index.html">View Demo</a>
+
+</div>
+
+</div>
+</section>
+<section class="pricing" id="pricing">
+
+    <h2>Our Pricing</h2>
+    
+    <div class="pricing-box">
+    
+    <div class="price-card">
+    <h3>Basic</h3>
+    <h1>₹1999</h1>
+    <p>1 Page Website</p>
+    <p>Mobile Responsive</p>
+    <p>Basic Design</p>
+    <button onclick="contact()">Choose Plan</button>
+    </div>
+    
+    <div class="price-card ">
+    <h3>Standard</h3>
+    <h1>₹3999</h1>
+    <p>3-5 Pages</p>
+    <p>Modern UI Design</p>
+    <p>WhatsApp Integration</p>
+    <button onclick="contact()">Choose Plan</button>
+    </div>
+    
+    
+    
+    </div>
+    
+    </section>
+
+<!-- CONTACT -->
+<section class="contact" id="contact">
+<h2>Contact Us</h2> <p>📞 8438673427</p>
+<p>Call / WhatsApp us to get your website</p>
+<button onclick="window.location.href='https://wa.me/919876543210'">
+Contact Now
+</button>
+</section>
+
+<!-- WHATSAPP -->
+<!-- WhatsApp button (WORKING) -->
+<a href="https://wa.me/8438673427" class="whatsapp"></a>
+
+<!-- FOOTER -->
+<footer>
+<p>© 2026 CraftNexa Studio | All Rights Reserved</p>
+</footer>
+
+<script>
+function scrollToSection(id){
+    document.getElementById(id).scrollIntoView({behavior:'smooth'});
+}
+
+/* PARTICLES */
+particlesJS("particles-js", {
+  "particles": {
+    "number": { "value": 80 },
+    "size": { "value": 3 },
+    "move": { "speed": 2 },
+    "line_linked": { "enable": true }
+  }
+});
+</script>
+
+</body>
+</html>

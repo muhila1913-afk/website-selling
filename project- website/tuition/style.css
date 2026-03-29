@@ -1,0 +1,155 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* BODY */
+body {
+    background: #0f172a;
+    color: white;
+    overflow-x: hidden;
+}
+
+/* NAVBAR */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    background: rgba(0,0,0,0.5);
+    position: sticky;
+    top: 0;
+}
+
+nav a {
+    color: white;
+    margin: 0 10px;
+    text-decoration: none;
+    transition: 0.3s;
+}
+
+nav a:hover {
+    color: #00c6ff;
+}
+
+/* HERO SECTION */
+.hero {
+    height: 100vh;
+    background:
+    linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)),
+    url("https://images.unsplash.com/photo-1523240795612-9a054b0db644");
+
+    background-size: cover;
+    background-position: center;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+/* GLASS EFFECT */
+.hero-content {
+    background: rgba(255,255,255,0.1);
+    padding: 40px;
+    border-radius: 20px;
+
+    backdrop-filter: blur(10px);
+    -webkit-backdrop-filter: blur(10px);
+
+    box-shadow: 0 0 30px rgba(0,0,0,0.5);
+
+    animation: float 3s ease-in-out infinite;
+}
+
+/* FLOAT ANIMATION */
+@keyframes float {
+    0% { transform: translateY(0px); }
+    50% { transform: translateY(-10px); }
+    100% { transform: translateY(0px); }
+}
+
+/* BUTTON */
+.btn {
+    display: inline-block;
+    margin-top: 15px;
+    padding: 10px 20px;
+
+    background: linear-gradient(45deg, #00c6ff, #0072ff);
+    color: white;
+
+    border-radius: 25px;
+    text-decoration: none;
+    font-weight: bold;
+
+    transition: 0.3s;
+}
+
+.btn:hover {
+    transform: scale(1.1);
+    box-shadow: 0 0 20px rgba(0, 200, 255, 0.7);
+}
+
+/* SECTION */
+section {
+    padding: 60px 20px;
+    text-align: center;
+}
+
+/* GRID */
+.grid {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+/* CARD */
+.card {
+    width: 280px;
+    background: rgba(255,255,255,0.1);
+    padding: 20px;
+    border-radius: 15px;
+    transition: 0.3s;
+}
+
+/* 3D HOVER EFFECT */
+.card:hover {
+    transform: rotateY(10deg) scale(1.05);
+    box-shadow: 0 0 20px #00c6ff;
+}
+
+/* CARD IMAGE */
+.card img {
+    width: 100%;
+    border-radius: 10px;
+    margin-bottom: 10px;
+}
+
+/* PARTICLES BACKGROUND */
+.particles {
+    position: fixed;
+    width: 100%;
+    height: 100%;
+
+    background-image: radial-gradient(#00c6ff 1px, transparent 1px);
+    background-size: 40px 40px;
+
+    animation: moveBg 10s linear infinite;
+    z-index: -1;
+}
+
+/* PARTICLE ANIMATION */
+@keyframes moveBg {
+    from { background-position: 0 0; }
+    to { background-position: 100px 100px; }
+}
+
+/* FOOTER */
+footer {
+    padding: 20px;
+    text-align: center;
+    background: rgba(0,0,0,0.5);
+}
